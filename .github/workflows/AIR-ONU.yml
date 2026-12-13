@@ -45,7 +45,7 @@ jobs:
       wrt_branch: ${{ steps.check.outputs.wrt_branch }}
       wrt_repo: ${{ steps.check.outputs.wrt_repo }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: 比对上游 SHA
         id: check
@@ -98,7 +98,7 @@ jobs:
       WRT_THEME: footstrap
       WRT_NAME: OWRT
       WRT_SSID: OWRT
-      WRT_WORD: "12345678"
+      WRT_WORD: ""
       WRT_IP: 192.168.1.1
       WRT_PW: 无
       WRT_REPO: ${{ needs.precheck.outputs.wrt_repo }}
